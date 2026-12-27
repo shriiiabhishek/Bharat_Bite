@@ -1,86 +1,109 @@
-🇮🇳 Bharat Bite – All-in-One Food & Hotel Management Platform
+🇮🇳 Bharat Bite | Indian Food & Hotel Management Platform
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF9933&center=true&vCenter=true&width=750&lines=Welcome+to+Bharat+Bite+%F0%9F%8D%BD%EF%B8%8F;Discover+Food+Across+India+%F0%9F%87%AE%F0%9F%87%B3;Smart+Food+Ordering+%26+Management;One+Platform.+Multiple+Food+Choices." alt="Bharat Bite animated introduction" />🍽️ Discover • Order • Enjoy
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9933,50:FFFFFF,100:138808&height=200&section=header&text=Bharat%20Bite&fontSize=48&fontColor=202020&animation=fadeIn&fontAlignY=38&desc=Discover%20Indian%20Food.%20Simplify%20Ordering.&descAlignY=60&descSize=17" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=FF9933&center=true&vCenter=true&width=750&lines=One+Platform.+Multiple+Food+Choices.;From+Street+Food+to+Restaurant+Meals.;Explore+Food.+Check+Prices.+Order+Easily.;A+Digital+Food+Experience+Inspired+by+India." alt="Bharat Bite animated tagline" /><br/>"Project" (https://img.shields.io/badge/Project-Bharat%20Bite-FF9933?style=for-the-badge)
+"Status" (https://img.shields.io/badge/Development-In%20Progress-blue?style=for-the-badge)
+"Platform" (https://img.shields.io/badge/Platform-Web%20Application-138808?style=for-the-badge)
 
-An All-in-One Indian Food & Hotel Management Platform
-
-""GitHub" (https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)" (https://github.com/shriiiabhishek/Bharat_Bite)
-""Developer" (https://img.shields.io/badge/Developer-Abhishek%20Shrivastava-orange?style=for-the-badge)" (https://github.com/shriiiabhishek)
+"View Repository" (https://github.com/shriiiabhishek/Bharat_Bite) • "Report an Issue" (https://github.com/shriiiabhishek/Bharat_Bite/issues)
 
 </div>---
 
-📖 About the Project
+🍽️ About Bharat Bite
 
-Bharat Bite is an all-in-one Indian food and hotel management platform concept designed to bring different food and hospitality services together in one place.
+Bharat Bite is an Indian food and hotel management web application concept designed to bring different food services and menu options together on one digital platform.
 
-The platform aims to make it easier for customers to explore available food items, check prices, select their requirements and place orders.
+The idea is simple: customers should be able to explore food items, understand their prices, select what they need and place their orders conveniently.
 
-From everyday meals to snacks, beverages and traditional Indian dishes, Bharat Bite aims to provide a convenient food-ordering experience.
+From traditional Indian meals and dhaba-style food to snacks, beverages and desserts, Bharat Bite aims to make food discovery and ordering easier.
 
-🎯 Project Objectives
+The platform is designed around two important perspectives:
 
-- Create a centralized food and hotel management platform.
-- Display food products with their prices.
-- Help customers explore different food categories.
-- Make food selection and ordering convenient.
-- Support hotel and restaurant food management.
-- Provide a simple and user-friendly interface.
+- Customer: Explore food options, view prices and select requirements.
+- Hotel / Restaurant: Organize food items, manage menu information and handle customer orders.
 
-🍛 Food Categories
+🎯 The Problem We Want to Solve
 
-The platform is intended to cover a wide variety of Indian food options.
+Customers often have to check different menus or ask about prices and availability before deciding what to order.
 
-Category| Examples
-🍽️ Main Course| Roti, Rice, Dal, Chole
-🥞 South Indian| Dosa, Idli, Vada
-🍔 Fast Food| Burger, Sandwich, Snacks
-🍦 Desserts| Ice Cream, Sweets
-☕ Beverages| Tea, Coffee, Cold Drinks
-💧 Essentials| Drinking Water
-🍛 Indian Meals| Thali and Daily Meals
+Food businesses also need a convenient way to organize their products and customer orders.
 
-✨ Planned Platform Features
+Bharat Bite aims to bring these experiences together through one platform.
 
-- 🛒 Food item selection and ordering
-- 💰 Product-wise price display
-- 📋 Food category management
-- 🏨 Hotel and restaurant management
-- 📦 Customer order management
-- 👤 Customer-friendly interface
-- 📱 Responsive web experience
+✨ Platform Concept
 
-Note: These describe the intended platform scope. Individual features should be marked as completed only after they are implemented and tested.
+Module| Purpose
+🍛 Food Menu| Explore different food categories
+💰 Price Display| View item-wise prices
+🛒 Ordering| Select required food items
+🏨 Hotel Management| Organize hotel and restaurant information
+📦 Order Management| Manage customer orders
+👤 Customer Experience| Simple and convenient interaction
 
-🛠️ Technology Stack
+These describe the intended platform modules; implementation status depends on the current application code.
+
+🇮🇳 Explore Different Food Categories
+
+<div align="center">🍽️ Category| Food Examples
+Indian Meals| Roti, Rice, Dal, Thali
+Dhaba Specials| Chole, Sabzi, Paratha
+South Indian| Dosa, Idli, Vada
+Fast Food| Burger, Sandwich, Snacks
+Beverages| Tea, Coffee, Cold Drinks
+Desserts| Ice Cream, Sweets
+Essentials| Drinking Water
+
+</div>🛠️ Technology Stack
 
 <div align="center">Frontend
 
-<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,html,css" />Backend & Development
+<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,html,css" alt="Frontend technologies" />Backend & Integration
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask" />Tools & Libraries
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask" alt="Backend technologies" />Tools & Libraries
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" /><img src="https://img.shields.io/badge/Google%20GenAI-AI%20Integration-4285F4?style=for-the-badge&logo=google&logoColor=white" /></div>📂 Repository Structure
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development tools" /><br/><img src="https://img.shields.io/badge/Google%20GenAI-AI%20SDK-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Lucide-Icons-black?style=for-the-badge" /></div>Verified root dependencies include:
+
+- React and React DOM
+- TypeScript
+- Vite
+- Tailwind CSS
+- Express
+- Google GenAI SDK
+- Lucide React
+- dotenv
+
+The repository also contains a "bharatbite_flask" directory. Its internal implementation should be documented separately after verification.
+
+📁 Repository Structure
 
 Bharat_Bite/
 │
 ├── bharatbite_flask/
+│   └── Flask-related application folder
+│
 ├── src/
+│   └── Frontend source code
+│
+├── .env.example
+├── .gitignore
+├── CNAME
 ├── index.html
 ├── metadata.json
 ├── package.json
 ├── tsconfig.json
 ├── vite.config.ts
-├── .env.example
-├── .gitignore
+│
 └── README.md
 
 ⚙️ Installation & Setup
+
+Follow these steps to run the frontend application locally.
 
 1. Clone the repository
 
 git clone https://github.com/shriiiabhishek/Bharat_Bite.git
 
-2. Open the project folder
+2. Open the project
 
 cd Bharat_Bite
 
@@ -90,9 +113,11 @@ npm install
 
 4. Configure environment variables
 
-Check ".env.example" and create a local ".env" file if required by the application.
+Check ".env.example" for the environment variables required by the application.
 
-Never upload private API keys or passwords to GitHub.
+Create a local ".env" file if needed and add your own valid credentials.
+
+Important: Never upload API keys, passwords or private credentials to GitHub.
 
 5. Start the development server
 
@@ -102,30 +127,67 @@ npm run dev
 
 http://localhost:3000
 
-7. Create a production build
+7. Build the application
 
 npm run build
 
-🚀 Project Vision
+8. Preview the production build
 
-Bharat Bite aims to make food ordering and hotel management more accessible through a single digital platform.
+npm run preview
 
-The vision is to connect customers with a variety of Indian food choices while making product selection, pricing and order management easier.
+9. Check TypeScript
 
-👨‍💻 Developer
+npm run lint
 
-Abhishek Shrivastava
+🗺️ Future Development Roadmap
 
-🎓 B.Tech – Computer Science & Engineering, 3rd Year
-🏛️ AKS University, Satna, Madhya Pradesh
+The following are planned development directions, not claims of completed functionality.
 
-Interests: Full Stack Development | Python | Artificial Intelligence | Machine Learning
+- [ ] Customer-friendly food browsing
+- [ ] Food categories and item-wise pricing
+- [ ] Shopping cart and order summary
+- [ ] Customer order placement
+- [ ] Hotel / restaurant dashboard
+- [ ] Menu and product management
+- [ ] Order status management
+- [ ] Customer and administrator authentication
+- [ ] Responsive mobile experience
+- [ ] Payment integration
 
-- GitHub: https://github.com/shriiiabhishek
-- Repository: https://github.com/shriiiabhishek/Bharat_Bite
+🔐 Security & Configuration
+
+- Keep API credentials in environment variables.
+- Do not commit private ".env" files.
+- Validate customer inputs on the server.
+- Protect administrative operations.
+- Use secure authentication when implemented.
+
+🌱 Project Vision
+
+Bharat Bite is inspired by India's diverse food culture.
+
+The goal is to develop a convenient digital platform where different food choices, menu prices and hotel services can come together.
+
+From a cup of chai to a complete Indian thali — make food discovery simpler.
 
 ---
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF9933&center=true&vCenter=true&width=650&lines=Made+With+Passion+%E2%9D%A4%EF%B8%8F;Inspired+By+Indian+Food+Culture+%F0%9F%87%AE%F0%9F%87%B3;Bharat+Bite+%E2%80%93+Taste+India+Together!" />🇮🇳 Taste the Diversity of India, One Bite at a Time! 🍽️
+👨‍💻 Developer
+
+<div align="center"><img src="https://img.shields.io/badge/Developed%20By-Abhishek%20Shrivastava-orange?style=for-the-badge" />Abhishek Shrivastava
+
+B.Tech Computer Science & Engineering | 3rd Year
+
+AKS University, Satna, Madhya Pradesh
+
+""GitHub" (https://img.shields.io/badge/GitHub-shriiiabhishek-181717?style=for-the-badge&logo=github)" (https://github.com/shriiiabhishek)
+
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/abhishek-shrivastava-012832316/)
+
+</div>---
+
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF9933&center=true&vCenter=true&width=700&lines=Made+With+Passion+%E2%9D%A4%EF%B8%8F;Inspired+By+India's+Food+Culture+%F0%9F%87%AE%F0%9F%87%B3;Bharat+Bite+%E2%80%94+Taste+India+Together!" alt="Animated closing message" />🇮🇳 Discover • Order • Enjoy 🍽️
+
+Building Ideas Into Reality. 🚀
 
 </div>
