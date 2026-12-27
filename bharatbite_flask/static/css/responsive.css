@@ -1,0 +1,23 @@
+@media (max-width: 960px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hq-grid, .product-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 680px) {
+  .site-nav { display: none; }
+  .site-nav.is-open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    padding: 16px 24px;
+    background: var(--ivory);
+    border-bottom: 1px solid var(--border);
+  }
+  .header-action { display: none; }
+  .menu-toggle { display: inline-flex; }
+  .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+  .hq-grid, .product-grid { grid-template-columns: 1fr; }
+}

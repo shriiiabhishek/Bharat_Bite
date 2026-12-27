@@ -1,0 +1,6 @@
+{
+  "name": "BharatBite",
+  "description": "One India. Every Taste. Every Celebration. All-India smart hospitality, regional food discovery, festival offers, voice ordering, and catering platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

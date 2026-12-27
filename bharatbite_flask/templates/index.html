@@ -1,0 +1,131 @@
+{% extends "base.html" %}
+{% block content %}
+{% if active_festival %}
+<div class="festival-banner festival-shimmer">
+  <div class="container festival-banner-inner">
+    <span><strong>{{ active_festival.name }}</strong> · {{ active_festival.banner_message }}</span>
+    {% if active_festival.discount_percent > 0 %}
+    <span class="festival-pct">{{ "%.0f"|format(active_festival.discount_percent) }}% Off</span>
+    {% endif %}
+  </div>
+</div>
+{% endif %}
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy anim-fade-up">
+      <p class="kicker">All-India Smart Hospitality Platform</p>
+      <h1 class="hero-title">One India. Every Taste. Every Celebration.</h1>
+      <p class="hero-subtitle">
+        Connect hotels, restaurants, dhabas, cafes, catering organizers and guests across all
+        28 Indian states and 8 union territories on one unified platform.
+      </p>
+      <div class="hero-actions">
+        <a href="#locations" class="btn btn-primary">Select Your Region</a>
+        <a href="#flavours" class="btn btn-outline">Explore Flavours</a>
+      </div>
+    </div>
+    <div class="hero-visual anim-float">
+      <svg viewBox="0 0 520 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BharatBite hospitality plate illustration">
+        <rect width="520" height="360" rx="14" fill="#143628" />
+        <circle cx="260" cy="180" r="126" fill="none" stroke="#c6922c" stroke-opacity="0.35" stroke-width="1.5" />
+        <circle cx="260" cy="180" r="98" fill="#1b4634" stroke="#d96b27" stroke-opacity="0.6" stroke-width="2" />
+        <circle cx="260" cy="142" r="24" fill="#d96b27" />
+        <circle cx="212" cy="196" r="20" fill="#e8b86d" />
+        <circle cx="308" cy="196" r="20" fill="#f5ede0" />
+        <circle cx="260" cy="222" r="18" fill="#9c4a1d" />
+        <text x="260" y="330" text-anchor="middle" fill="#fbf8f3" font-family="Playfair Display, serif" font-size="18">
+          Regional Thali Architecture
+        </text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="container kpi-strip">
+    <div class="kpi-item">
+      <span class="kpi-value">{{ stats.states_count }}</span>
+      <span class="kpi-label">States &amp; Union Territories</span>
+    </div>
+    <div class="kpi-item">
+      <span class="kpi-value">{{ stats.hq_count }}</span>
+      <span class="kpi-label">Proposed Regional HQs</span>
+    </div>
+    <div class="kpi-item">
+      <span class="kpi-value">{{ stats.categories_count }}</span>
+      <span class="kpi-label">Food Categories</span>
+    </div>
+    <div class="kpi-item">
+      <span class="kpi-value">{{ stats.products_count }}</span>
+      <span class="kpi-label">Seeded Dishes</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="locations">
+  <div class="container">
+    <div class="section-header">
+      <h2>India-Wide Location &amp; Proposed Headquarters</h2>
+      <p>Select a state to preview its suggested default language and home-state regional dish highlights.</p>
+    </div>
+    <div class="location-controls">
+      <div class="field">
+        <label for="stateSelector">Select State / Union Territory</label>
+        <select id="stateSelector">
+          <option value="">All India</option>
+          {% for state in states %}
+          <option value="{{ state.code }}" data-lang="{{ state.default_language }}">
+            {{ state.name }} ({{ state.code }})
+          </option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="selected-meta" id="selectedLocationMeta">
+        Suggested Language: <strong>English / Hindi</strong>
+      </div>
+    </div>
+
+    <div class="hq-grid">
+      {% for hq in headquarters %}
+      <article class="hq-card anim-card">
+        <span class="hq-code">{{ hq.code }} · Proposed</span>
+        <h3>{{ hq.city_name }}</h3>
+        <p>{{ hq.name }} · {{ hq.zone }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="flavours">
+  <div class="container">
+    <div class="section-header">
+      <h2>Discover India's Famous Flavours</h2>
+      <p>Prices are served live from SQLite through the <code>/api/products</code> endpoint.</p>
+    </div>
+    <div class="product-grid" id="productGrid">
+      {% for p in products %}
+      <article class="product-card anim-card" data-origin="{{ p.origin_state.code if p.origin_state else '' }}">
+        <p class="product-meta">
+          {{ p.category.name }} · {{ p.origin_state.name if p.origin_state else 'All India' }}
+        </p>
+        <h3>{{ p.name }}</h3>
+        <p class="product-desc">{{ p.description }}</p>
+        <div class="product-footer">
+          <span class="price">₹{{ "%.2f"|format(p.regular_price) }} / {{ p.unit }}</span>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="festivals">
+  <div class="container">
+    <h2>Festival Offer Engine (Configurable Calendar)</h2>
+    <p class="section-desc-light">
+      All festival dates are configurable inside SQLite because Indian lunar festivals shift
+      dates annually. Phase 1 applies the single best eligible discount without accidental stacking.
+    </p>
+  </div>
+</section>
+{% endblock %}
